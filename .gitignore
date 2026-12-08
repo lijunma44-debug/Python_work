@@ -1,0 +1,15 @@
+# 忽略数据库文件，不要上传db、sqlite,测试文件
+*.db
+*.sqlite
+test.ipynb
+# python缓存
+__pycache__/
+*.pyc
+
+# jupyter检查点缓存
+.ipynb_checkpoints/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+
